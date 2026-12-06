@@ -4,6 +4,8 @@ This is the companion repository for the stimulation experiments in *Beyond reti
 
 The companion [encoding repository](https://github.com/lucabaroni/brcnn-cortical-prostheses) covers the encoding experiments.
 
+![Figure 4. Visually and optogenetically evoked responses to gratings and MNIST digits, stimulation fidelity across five protocols, and sensitivity to orientation and position errors.](docs/figure4.png)
+
 ## Inputs
 
 Obtain `beyond-retinotopy-stimulation-inputs.tar.gz` (406 MB) from the shared directory beside this checkout or request it from the authors. It contains the saved responses, stimuli, emitter patterns, neuron geometry and model checkpoints. From the repository root:
