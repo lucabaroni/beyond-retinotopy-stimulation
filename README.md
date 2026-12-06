@@ -1,6 +1,6 @@
 # Beyond Retinotopy · stimulation experiments
 
-This is the companion repository for the stimulation experiments in *Beyond retinotopy: exploiting native visual representations in cortical neuroprostheses for vision loss remediation* by Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias, and Jan Antolik.
+This is the companion repository for the stimulation experiments in *Beyond retinotopy: exploiting native visual representations in cortical neuroprostheses for vision loss remediation* by Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias, and Jan Antolik. The code for the encoding experiments is available in the [encoding repository](https://github.com/lucabaroni/brcnn-cortical-prostheses).
 
 ![Figure 4. Visually and optogenetically evoked responses to gratings and MNIST digits, stimulation fidelity across five protocols, and sensitivity to orientation and position errors.](docs/figure4.png)
 
