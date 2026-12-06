@@ -1,0 +1,240 @@
+{
+  "visual_grating": {
+    "kind": "visual",
+    "images": "Images/gratings",
+    "trials": 20,
+    "response": "optostim_energy/calibration/visual_responses.h5",
+    "stimuli": 4
+  },
+  "brcnn_intensity_0.10": {
+    "kind": "optical",
+    "images": "Images_for_optostim/model_x/gratings",
+    "intensity": 0.1,
+    "trials": 20,
+    "response": "optostim_energy/calibration/brcnn_intensity_0.10_responses.h5",
+    "stimuli": 4
+  },
+  "energy_intensity_0.10": {
+    "kind": "optical",
+    "images": "Images_for_optostim/energy/gratings",
+    "intensity": 0.1,
+    "trials": 20,
+    "response": "optostim_energy/calibration/energy_intensity_0.10_responses.h5",
+    "stimuli": 4
+  },
+  "brcnn_random501_grating_i0.25": {
+    "kind": "optical",
+    "images": "optostim_energy/brcnn_random_orientation_501_20261123/patterns/grating",
+    "intensity": 0.25,
+    "trials": 20,
+    "response": "optostim_energy/grating_extension_20261126/brcnn_random501_grating_i0.25_responses.h5",
+    "stimuli": 4
+  },
+  "cnn10_grating_i0.3": {
+    "kind": "optical",
+    "images": "optostim_energy/cnn_trial10_stimulation_20261122/patterns/grating",
+    "intensity": 0.3,
+    "trials": 20,
+    "response": "optostim_energy/grating_extension_20261126/cnn10_grating_i0.3_responses.h5",
+    "stimuli": 4
+  },
+  "retinotopic_intensity_0.025": {
+    "kind": "optical",
+    "images": "Images_for_optostim/retinotopic/gratings",
+    "intensity": 0.025,
+    "trials": 20,
+    "response": "optostim_energy/retinotopic_calibration/retinotopic_intensity_0.025_responses.h5",
+    "stimuli": 4
+  },
+  "visual_mnist": {
+    "kind": "visual",
+    "images": "Images/MNIST_220x220",
+    "trials": 20,
+    "response": "optostim_energy/comparison/mnist/visual_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist": {
+    "kind": "optical",
+    "images": "Images_for_optostim/model_x/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 20,
+    "response": "optostim_energy/comparison/mnist/brcnn_mnist_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist": {
+    "kind": "optical",
+    "images": "Images_for_optostim/energy/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 20,
+    "response": "optostim_energy/comparison/mnist/energy_mnist_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_random501_mnist_i0.25_8tr": {
+    "kind": "optical",
+    "images": "optostim_energy/brcnn_random_orientation_501_20261123/patterns/mnist",
+    "intensity": 0.25,
+    "trials": 8,
+    "response": "optostim_energy/mnist_followup_slow8_20261127/brcnn_random501_mnist_i0.25_8tr_responses.h5",
+    "stimuli": 30
+  },
+  "cnn10_mnist_i0.3_8tr": {
+    "kind": "optical",
+    "images": "optostim_energy/cnn_trial10_stimulation_20261122/patterns/mnist",
+    "intensity": 0.3,
+    "trials": 8,
+    "response": "optostim_energy/mnist_selected_20261126/cnn10_mnist_i0.3_8tr_responses.h5",
+    "stimuli": 30
+  },
+  "retinotopic_mnist_i0.025_8tr": {
+    "kind": "optical",
+    "images": "Images_for_optostim/retinotopic/MNIST_220x220",
+    "intensity": 0.025,
+    "trials": 8,
+    "response": "optostim_energy/mnist_followup_slow8_20261127/retinotopic_mnist_i0.025_8tr_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_15": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/brcnn/MNIST_220x220/orientation_15",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_orientation_15_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_15": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/energy/MNIST_220x220/orientation_15",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_orientation_15_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_30": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/brcnn/MNIST_220x220/orientation_30",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_orientation_30_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_30": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/energy/MNIST_220x220/orientation_30",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_orientation_30_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_45": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/brcnn/MNIST_220x220/orientation_45",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_orientation_45_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_45": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/energy/MNIST_220x220/orientation_45",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_orientation_45_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_60": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/brcnn/MNIST_220x220/orientation_60",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_orientation_60_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_60": {
+    "kind": "optical",
+    "images": "optostim_energy/robustness/patterns/energy/MNIST_220x220/orientation_60",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 0,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_orientation_60_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_100": {
+    "kind": "optical",
+    "images": "Images_for_optostim/model_x/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 100,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_shift_100_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_shift_100": {
+    "kind": "optical",
+    "images": "Images_for_optostim/energy/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 100,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_shift_100_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_250": {
+    "kind": "optical",
+    "images": "Images_for_optostim/model_x/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 250,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_shift_250_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_shift_250": {
+    "kind": "optical",
+    "images": "Images_for_optostim/energy/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 250,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_shift_250_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_500": {
+    "kind": "optical",
+    "images": "Images_for_optostim/model_x/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 500,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_shift_500_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_shift_500": {
+    "kind": "optical",
+    "images": "Images_for_optostim/energy/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 500,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_shift_500_responses.h5",
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_1000": {
+    "kind": "optical",
+    "images": "Images_for_optostim/model_x/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 1000,
+    "response": "optostim_energy/robustness_standard_8/brcnn_mnist_shift_1000_responses.h5",
+    "stimuli": 30
+  },
+  "energy_mnist_shift_1000": {
+    "kind": "optical",
+    "images": "Images_for_optostim/energy/MNIST_220x220",
+    "intensity": 0.1,
+    "trials": 8,
+    "shift_um": 1000,
+    "response": "optostim_energy/robustness_standard_8/energy_mnist_shift_1000_responses.h5",
+    "stimuli": 30
+  }
+}

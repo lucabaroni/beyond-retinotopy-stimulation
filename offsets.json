@@ -1,0 +1,196 @@
+{
+  "jobs": [
+    {
+      "name": "brcnn_mnist_orientation_15",
+      "family": "brcnn",
+      "kind": "orientation",
+      "level": 15,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_orientation_15",
+      "family": "energy",
+      "kind": "orientation",
+      "level": 15,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "brcnn_mnist_orientation_30",
+      "family": "brcnn",
+      "kind": "orientation",
+      "level": 30,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_orientation_30",
+      "family": "energy",
+      "kind": "orientation",
+      "level": 30,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "brcnn_mnist_orientation_45",
+      "family": "brcnn",
+      "kind": "orientation",
+      "level": 45,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_orientation_45",
+      "family": "energy",
+      "kind": "orientation",
+      "level": 45,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "brcnn_mnist_orientation_60",
+      "family": "brcnn",
+      "kind": "orientation",
+      "level": 60,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_orientation_60",
+      "family": "energy",
+      "kind": "orientation",
+      "level": 60,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "brcnn_mnist_shift_100",
+      "family": "brcnn",
+      "kind": "shift",
+      "level": 100,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_shift_100",
+      "family": "energy",
+      "kind": "shift",
+      "level": 100,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "brcnn_mnist_shift_250",
+      "family": "brcnn",
+      "kind": "shift",
+      "level": 250,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_shift_250",
+      "family": "energy",
+      "kind": "shift",
+      "level": 250,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "brcnn_mnist_shift_500",
+      "family": "brcnn",
+      "kind": "shift",
+      "level": 500,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_shift_500",
+      "family": "energy",
+      "kind": "shift",
+      "level": 500,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "brcnn_mnist_shift_1000",
+      "family": "brcnn",
+      "kind": "shift",
+      "level": 1000,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    },
+    {
+      "name": "energy_mnist_shift_1000",
+      "family": "energy",
+      "kind": "shift",
+      "level": 1000,
+      "parameters": {
+        "experiments.num_trials": 8,
+        "experiments.intensities": [
+          0.1
+        ]
+      }
+    }
+  ]
+}

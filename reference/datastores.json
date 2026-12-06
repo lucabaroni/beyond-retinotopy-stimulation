@@ -1,0 +1,170 @@
+{
+  "visual_grating": {
+    "modified_parameters_sha256": "7281a335ad7b1589ef140ad7071778921218c2791d3c8de83708b5621b677c82",
+    "datastore": "LSV1M/20250130-174515[param_nat_img.defaults]CombinationParamSearch{trial:[0],experiments.images_dir:[1],experiments.num_skipped_images:[0],experiments.num_images:[4],experiments.num_trials:[20],experiments.duration:[560]}/V1_model_Dataset_ParameterSearch_____duration:560_images_dir:1_num_images:4_num_skipped_images:0_num_trials:20_trial:0",
+    "stored_trials": 20,
+    "stimuli": 4
+  },
+  "brcnn_intensity_0.10": {
+    "modified_parameters_sha256": "12b12d9903f23f85dd2819af04f3e9f5e4770ea20908c190c950e29b2cb2b97a",
+    "datastore": "LSV1M/20261109-155003GratingCalibration/brcnn_intensity_0.10/V1_model_Dataset_ParameterSearch_____duration:560_images_path:101_intensities:[0.1]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 4
+  },
+  "energy_intensity_0.10": {
+    "modified_parameters_sha256": "7b2ebe88acde8ecab9c0d4191907ad94b140a9c015b5705c607f2d8859f4d1b7",
+    "datastore": "LSV1M/20261109-155003GratingCalibration/energy_intensity_0.10/V1_model_Dataset_ParameterSearch_____duration:560_images_path:301_intensities:[0.1]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 4
+  },
+  "brcnn_random501_grating_i0.25": {
+    "modified_parameters_sha256": "6cef52f1e1cb655ba7c502b96bc1068bee248b675db6edc73dd718babfb11b5e",
+    "datastore": "LSV1M/20261126GratingExtension/brcnn_random501_grating_i0.25/V1_model_Dataset_ParameterSearch_____duration:560_images_path:brg_intensities:[0.25]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 4
+  },
+  "cnn10_grating_i0.3": {
+    "modified_parameters_sha256": "a128cd9a9d844fe4f03df0e03a4ff421ae6af33c2ab366511c72b829ff424f23",
+    "datastore": "LSV1M/20261126GratingExtension/cnn10_grating_i0.3/V1_model_Dataset_ParameterSearch_____duration:560_images_path:t10g_intensities:[0.3]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 4
+  },
+  "retinotopic_intensity_0.025": {
+    "modified_parameters_sha256": "bd33ef2ee0c40fff7d486f47264765ec916db53e9f994b45b1a9f6d89645b255",
+    "datastore": "LSV1M/20261112-142053GratingCalibration/retinotopic_intensity_0.03/V1_model_Dataset_ParameterSearch_____duration:560_images_path:201_intensities:[0.025]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 4
+  },
+  "visual_mnist": {
+    "modified_parameters_sha256": "19651e836244c3256d079bbc90bf51d3e58088f15d3c7d38af80d906c376c069",
+    "datastore": "LSV1M/20250130-174525[param_nat_img.defaults]CombinationParamSearch{trial:[0],experiments.images_dir:[2],experiments.num_skipped_images:[0],experiments.num_images:[30],experiments.num_trials:[20],experiments.duration:[560]}/V1_model_Dataset_ParameterSearch_____duration:560_images_dir:2_num_images:30_num_skipped_images:0_num_trials:20_trial:0",
+    "stored_trials": 20,
+    "stimuli": 30
+  },
+  "brcnn_mnist": {
+    "modified_parameters_sha256": "ae6bcb4eaa7d0983a63ffd23320f71f059ba527e7ccbd6747830605d4f13fc4f",
+    "datastore": "LSV1M/20261110-011845BRCNNMNIST/brcnn_mnist/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 30
+  },
+  "energy_mnist": {
+    "modified_parameters_sha256": "b2478c4b76bdd3cf3d16e73f6e79a8e14ffc820279fdc50236e9772f619b2d41",
+    "datastore": "LSV1M/20261109-230509EnergyMNIST/energy_mnist/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 30
+  },
+  "brcnn_random501_mnist_i0.25_8tr": {
+    "modified_parameters_sha256": "7549f51a25a62decf81c4b7c7c2a17a9cf69333010f12c1becac35614986fe0e",
+    "datastore": "LSV1M/20261127MNISTSlow8Followup/brcnn_random501_mnist_i0.25_8tr/V1_model_Dataset_ParameterSearch_____duration:560_images_path:brm_intensities:[0.25]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "cnn10_mnist_i0.3_8tr": {
+    "modified_parameters_sha256": "325ef82f3e05999f4f67383036e194315f1b0ee2a2bcc57c87b2bdc436359dc9",
+    "datastore": "LSV1M/20261126SelectedMNIST/cnn10_mnist_i0.3_8tr/V1_model_Dataset_ParameterSearch_____duration:560_images_path:t10m_intensities:[0.3]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "retinotopic_mnist_i0.025_8tr": {
+    "modified_parameters_sha256": "53514255b8b69cfc0bf7e3ffa734183356292bc8bc7eafbdec4a5a6c1b5d4a65",
+    "datastore": "LSV1M/20261127MNISTSlow8Followup/retinotopic_mnist_i0.025_8tr/V1_model_Dataset_ParameterSearch_____duration:560_images_path:rtm_intensities:[0.025]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_15": {
+    "modified_parameters_sha256": "6e23af30ada8cd36a1f9cc06588f1ca67828189abd77d594156721c1d8850cd2",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_orientation_15/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_15": {
+    "modified_parameters_sha256": "845d0e02c168e2868a3a4f4bb31fcb6819c25dc2293cc19b859692f25f511f0f",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_orientation_15/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_30": {
+    "modified_parameters_sha256": "efe9f33a0233197667be7a6a50bd403ecffbb86ae8e0526b90829eca0f4c9191",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_orientation_30/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_30": {
+    "modified_parameters_sha256": "18331e79bd6a5422300eb723d9e51bc742945b4464c7d7b22741e00bef609b9c",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_orientation_30/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_45": {
+    "modified_parameters_sha256": "39e62e043316ba7523b1dc6ce2b6ad6eaec0d7beba5d4f49c22ee4a3af79d0f5",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_orientation_45/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_45": {
+    "modified_parameters_sha256": "9a0bc664c3f352c0cd26e252bd2ee2bf39d9a46b718e99337d23fe366b8a156a",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_orientation_45/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_orientation_60": {
+    "modified_parameters_sha256": "c41911bcb91edcfccfe665a64082bd9f000803ff4f7c9ff867737e239755eb25",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_orientation_60/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_orientation_60": {
+    "modified_parameters_sha256": "6b60b4110174b7bbcc0d567401c8522b0fe9edf269234694857c6b88708063a4",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_orientation_60/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_100": {
+    "modified_parameters_sha256": "6dabcc05df3607d323a836ba6d3ce8c969c33f43ce5f470c67ec967ca3e2db8a",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_shift_100/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_shift_100": {
+    "modified_parameters_sha256": "4b728b92637970ff7973111fda10307eb66599b26d4100a24568d11dc00575b8",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_shift_100/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_250": {
+    "modified_parameters_sha256": "9fd5bf870d2407854c67a5782cc202f028885a43d411f52c540b482751fd6566",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_shift_250/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_shift_250": {
+    "modified_parameters_sha256": "285889472f732bf66bd88f8a9c3dd5221516a6bcec972d684a2aa47131069fe1",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_shift_250/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_500": {
+    "modified_parameters_sha256": "1ca1dac30a9315f40419b373ff7ed8305406ac41ab504cda1fe422e90f5152f9",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_shift_500/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_shift_500": {
+    "modified_parameters_sha256": "863e918f6595f6861f35ede6d06d941bb7d5369f26856e30db5c4dd0e4603aba",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_shift_500/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "brcnn_mnist_shift_1000": {
+    "modified_parameters_sha256": "36d6289de31b006a66df60b9669869098b3f1889d15cc00254fdae812774a6ba",
+    "datastore": "LSV1M/20261119RobustnessStandard8/brcnn_mnist_shift_1000/V1_model_Dataset_ParameterSearch_____duration:560_images_path:102_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "energy_mnist_shift_1000": {
+    "modified_parameters_sha256": "a216935e08b2ef96baf11c823b7d0a182c426343e6afd9afde9086f0bce7282c",
+    "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_shift_1000/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  }
+}

@@ -1,0 +1,9 @@
+numpy==1.22.0
+scipy==1.10.0
+Pillow==11.3.0
+matplotlib==3.8.4
+torch==1.13.1
+torchvision==0.14.1
+nnfabrik==0.2.1
+datajoint==0.14.6
+neuralpredictors @ git+https://github.com/lucabaroni/neuralpredictors.git@571c0b31f50c90596952129ec3c74f3c3ada4165

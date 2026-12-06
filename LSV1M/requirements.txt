@@ -1,0 +1,19 @@
+-r ../requirements.txt
+Cython==3.0.11
+param==1.5.1
+parameters==0.2.1
+neo==0.12.0
+quantities==0.16.1
+mpi4py==4.0.1
+lazyarray==0.6.0
+interval==1.0.0
+elephant==1.1.1
+psutil==6.1.1
+future==1.0.0
+imagen @ git+https://github.com/CSNG-MFF/imagen.git@a4af248e161b896471d820f9f39e9374d99b1c69
+PyNN @ git+https://github.com/CSNG-MFF/PyNN.git@981853dd567cefb3e337accc5c13e1c8c99385ad
+mozaik @ git+https://github.com/lucabaroni/mozaik.git@13850ed3f9be167adc743b91772e23a7996779d4
+numpyencoder==0.3.0
+Sphinx==8.1.3
+imageio==2.36.1
+numba==0.60.0
