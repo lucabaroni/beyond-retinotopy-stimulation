@@ -6,6 +6,8 @@ The companion [encoding repository](https://github.com/lucabaroni/brcnn-cortical
 
 ![Figure 4. Visually and optogenetically evoked responses to gratings and MNIST digits, stimulation fidelity across five protocols, and sensitivity to orientation and position errors.](docs/figure4.png)
 
+*Updated Figure 4 with retinotopic stimulation at 0.05. The reproduction commands below use the manuscript setting of 0.025.*
+
 ## Inputs
 
 Obtain `beyond-retinotopy-stimulation-inputs.tar.gz` (406 MB) from the shared directory beside this checkout or request it from the authors. It contains the saved responses, stimuli, emitter patterns, neuron geometry and model checkpoints. From the repository root:
@@ -43,7 +45,7 @@ python simulate.py retinotopic_intensity_0.025 --first-image  # one image, one t
 python simulate.py retinotopic_intensity_0.025                # full grating condition
 ```
 
-For **panels A–D**, pass one condition name to `simulate.py`. Intensities below are the calibrated values used to generate the final figure.
+For **panels A–D**, pass one condition name to `simulate.py`. Intensities below are the calibrated values used in the manuscript figure.
 
 | Protocol | Intensity | Grating condition | MNIST condition |
 |---|---:|---|---|
@@ -66,4 +68,4 @@ while IFS= read -r condition; do python simulate.py "$condition" || exit 1; done
 STIM_RESPONSES="$STIM_EXPORT" OPENBLAS_NUM_THREADS=1 .venv/bin/python figure4.py
 ```
 
-The [condition registry](conditions.json) lists every input and response file. See the [reproduction details](docs/reproduction.md) for emitter-pattern generation, provenance and validation. A clean checkout reproduced the Figure 4 PNG byte-for-byte and all 124 rows of the four output tables exactly.
+The [condition registry](conditions.json) lists every input and response file. See the [reproduction details](docs/reproduction.md) for emitter-pattern generation, provenance and validation. A clean checkout reproduced the manuscript Figure 4 PNG byte-for-byte and all 124 rows of the four output tables exactly.
