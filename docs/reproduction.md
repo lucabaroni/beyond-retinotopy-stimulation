@@ -65,7 +65,7 @@ Fresh natural-vision and retinotopic simulations each presented the 0° grating 
 
 ## Provenance
 
-The paper inputs are identified by content because the working manuscript included uncommitted changes. The November 28 working `main.tex` SHA-256 is `21fb1dec345179542a193ca78ae2e30598b868c791cd7959faff179b0cf63a63` and the compiled manuscript SHA-256 is `15b573bfb4da70d23b16df128e8474b470404ac0532c4fca70c4ae444f254f8d`. The full stimulation figure was the default `figure4_combined.pdf` in the `figure4_calibrated_mnist_8tr` output directory.
+The paper inputs are identified by content because the working manuscript included uncommitted changes. The SHA-256 of the manuscript source (`main.tex`) is `21fb1dec345179542a193ca78ae2e30598b868c791cd7959faff179b0cf63a63` and the compiled manuscript SHA-256 is `15b573bfb4da70d23b16df128e8474b470404ac0532c4fca70c4ae444f254f8d`. The full stimulation figure was the default `figure4_combined.pdf` in the `figure4_calibrated_mnist_8tr` output directory.
 
 | Result or stage | Source used in the paper archive | Reproduction entry point |
 |---|---|---|

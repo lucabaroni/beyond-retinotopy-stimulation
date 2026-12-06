@@ -1,6 +1,6 @@
 # Beyond Retinotopy · stimulation experiments
 
-Reproduce Figure 4 of *Beyond Retinotopy: Exploiting Native Visual Representations in Cortical Neuroprostheses for Vision Loss Remediation* using the LSV1M spiking model. The November 28, 2026 manuscript compares visually and optogenetically evoked responses to four calibration gratings and 30 MNIST digits. The encoding experiments, including Supplementary Figure S1, are in the [companion repository](https://github.com/lucabaroni/brcnn-cortical-prostheses).
+Reproduce Figure 4 of *Beyond Retinotopy: Exploiting Native Visual Representations in Cortical Neuroprostheses for Vision Loss Remediation* using the LSV1M spiking model. Figure 4 compares visually and optogenetically evoked responses to four calibration gratings and 30 MNIST digits. The encoding experiments, including Supplementary Figure S1, are in the [companion repository](https://github.com/lucabaroni/brcnn-cortical-prostheses).
 
 ## Inputs
 
