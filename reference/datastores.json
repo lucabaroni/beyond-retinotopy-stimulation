@@ -29,12 +29,6 @@
     "stored_trials": 20,
     "stimuli": 4
   },
-  "retinotopic_intensity_0.025": {
-    "modified_parameters_sha256": "bd33ef2ee0c40fff7d486f47264765ec916db53e9f994b45b1a9f6d89645b255",
-    "datastore": "LSV1M/20261112-142053GratingCalibration/retinotopic_intensity_0.03/V1_model_Dataset_ParameterSearch_____duration:560_images_path:201_intensities:[0.025]_num_trials:20_sheets:0_trial:0",
-    "stored_trials": 20,
-    "stimuli": 4
-  },
   "visual_mnist": {
     "modified_parameters_sha256": "19651e836244c3256d079bbc90bf51d3e58088f15d3c7d38af80d906c376c069",
     "datastore": "LSV1M/20250130-174525[param_nat_img.defaults]CombinationParamSearch{trial:[0],experiments.images_dir:[2],experiments.num_skipped_images:[0],experiments.num_images:[30],experiments.num_trials:[20],experiments.duration:[560]}/V1_model_Dataset_ParameterSearch_____duration:560_images_dir:2_num_images:30_num_skipped_images:0_num_trials:20_trial:0",
@@ -62,12 +56,6 @@
   "cnn10_mnist_i0.3_8tr": {
     "modified_parameters_sha256": "325ef82f3e05999f4f67383036e194315f1b0ee2a2bcc57c87b2bdc436359dc9",
     "datastore": "LSV1M/20261126SelectedMNIST/cnn10_mnist_i0.3_8tr/V1_model_Dataset_ParameterSearch_____duration:560_images_path:t10m_intensities:[0.3]_num_trials:8_sheets:0_trial:0",
-    "stored_trials": 8,
-    "stimuli": 30
-  },
-  "retinotopic_mnist_i0.025_8tr": {
-    "modified_parameters_sha256": "53514255b8b69cfc0bf7e3ffa734183356292bc8bc7eafbdec4a5a6c1b5d4a65",
-    "datastore": "LSV1M/20261127MNISTSlow8Followup/retinotopic_mnist_i0.025_8tr/V1_model_Dataset_ParameterSearch_____duration:560_images_path:rtm_intensities:[0.025]_num_trials:8_sheets:0_trial:0",
     "stored_trials": 8,
     "stimuli": 30
   },
@@ -164,6 +152,18 @@
   "energy_mnist_shift_1000": {
     "modified_parameters_sha256": "a216935e08b2ef96baf11c823b7d0a182c426343e6afd9afde9086f0bce7282c",
     "datastore": "LSV1M/20261119RobustnessStandard8/energy_mnist_shift_1000/V1_model_Dataset_ParameterSearch_____duration:560_images_path:302_intensities:[0.1]_num_trials:8_sheets:0_trial:0",
+    "stored_trials": 8,
+    "stimuli": 30
+  },
+  "retinotopic_intensity_0.05": {
+    "modified_parameters_sha256": "438fa4178655d2d280ae35e7a3eef4dccc8e4d7d17c4363fa35724597004c5b7",
+    "datastore": "LSV1M/20261112-141814GratingCalibration/retinotopic_intensity_0.05/V1_model_Dataset_ParameterSearch_____duration:560_images_path:201_intensities:[0.05]_num_trials:20_sheets:0_trial:0",
+    "stored_trials": 20,
+    "stimuli": 4
+  },
+  "retinotopic_mnist_i0.05_8tr": {
+    "modified_parameters_sha256": "57212d15d29a2ced265f5f8d003db1c93c2bf0c99dceaf7930b1c938d75f52d3",
+    "datastore": "LSV1M/20261127MNISTSlow8Followup/retinotopic_mnist_i0.05_8tr/V1_model_Dataset_ParameterSearch_____duration:560_images_path:rtm_intensities:[0.05]_num_trials:8_sheets:0_trial:0",
     "stored_trials": 8,
     "stimuli": 30
   }

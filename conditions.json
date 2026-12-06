@@ -38,14 +38,6 @@
     "response": "optostim_energy/grating_extension_20261126/cnn10_grating_i0.3_responses.h5",
     "stimuli": 4
   },
-  "retinotopic_intensity_0.025": {
-    "kind": "optical",
-    "images": "Images_for_optostim/retinotopic/gratings",
-    "intensity": 0.025,
-    "trials": 20,
-    "response": "optostim_energy/retinotopic_calibration/retinotopic_intensity_0.025_responses.h5",
-    "stimuli": 4
-  },
   "visual_mnist": {
     "kind": "visual",
     "images": "Images/MNIST_220x220",
@@ -83,14 +75,6 @@
     "intensity": 0.3,
     "trials": 8,
     "response": "optostim_energy/mnist_selected_20261126/cnn10_mnist_i0.3_8tr_responses.h5",
-    "stimuli": 30
-  },
-  "retinotopic_mnist_i0.025_8tr": {
-    "kind": "optical",
-    "images": "Images_for_optostim/retinotopic/MNIST_220x220",
-    "intensity": 0.025,
-    "trials": 8,
-    "response": "optostim_energy/mnist_followup_slow8_20261127/retinotopic_mnist_i0.025_8tr_responses.h5",
     "stimuli": 30
   },
   "brcnn_mnist_orientation_15": {
@@ -235,6 +219,22 @@
     "trials": 8,
     "shift_um": 1000,
     "response": "optostim_energy/robustness_standard_8/energy_mnist_shift_1000_responses.h5",
+    "stimuli": 30
+  },
+  "retinotopic_intensity_0.05": {
+    "kind": "optical",
+    "images": "Images_for_optostim/retinotopic/gratings",
+    "intensity": 0.05,
+    "trials": 20,
+    "response": "optostim_energy/retinotopic_calibration/retinotopic_intensity_0.05_responses.h5",
+    "stimuli": 4
+  },
+  "retinotopic_mnist_i0.05_8tr": {
+    "kind": "optical",
+    "images": "Images_for_optostim/retinotopic/MNIST_220x220",
+    "intensity": 0.05,
+    "trials": 8,
+    "response": "optostim_energy/mnist_followup_slow8_20261127/retinotopic_mnist_i0.05_8tr_responses.h5",
     "stimuli": 30
   }
 }

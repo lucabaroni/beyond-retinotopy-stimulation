@@ -2,34 +2,31 @@
 
 This is the companion repository for the stimulation experiments in *Beyond retinotopy: exploiting native visual representations in cortical neuroprostheses for vision loss remediation* by Luca Baroni, Martin Picek, Saumil Patel, Andreas S. Tolias, and Jan Antolik.
 
-The companion [encoding repository](https://github.com/lucabaroni/brcnn-cortical-prostheses) covers the encoding experiments.
-
 ![Figure 4. Visually and optogenetically evoked responses to gratings and MNIST digits, stimulation fidelity across five protocols, and sensitivity to orientation and position errors.](docs/figure4.png)
-
-*Updated Figure 4 with retinotopic stimulation at 0.05. The reproduction commands below use the manuscript setting of 0.025.*
 
 ## Inputs
 
-Obtain `beyond-retinotopy-stimulation-inputs.tar.gz` (406 MB) from the shared directory beside this checkout or request it from the authors. It contains the saved responses, stimuli, emitter patterns, neuron geometry and model checkpoints. From the repository root:
+Obtain `beyond-retinotopy-stimulation-inputs-0.05.tar.gz` (408 MB) from the shared directory beside this checkout or request it from the authors. It contains the saved responses, stimuli, emitter patterns, neuron geometry and model checkpoints. From the repository root:
 
 ```bash
 export REPO="$PWD"
 export STIM_DATA="$REPO/../stimulation-inputs"
 export STIM_OUTPUT="$REPO/../paper-panels"
 mkdir -p "$STIM_DATA"
-tar -xzf "$REPO/../beyond-retinotopy-stimulation-inputs.tar.gz" -C "$STIM_DATA"
+tar -xzf "$REPO/../beyond-retinotopy-stimulation-inputs-0.05.tar.gz" -C "$STIM_DATA"
 (cd "$STIM_DATA" && sha256sum --quiet -c "$REPO/reference/inputs.sha256")
 ```
 
 ## Regenerate Figure 4 from saved responses
 
-This takes a few minutes on CPU. The output includes the figure and the score and comparison tables for panels C–F.
+Install Tectonic and Ghostscript on your PATH for PDF assembly and rasterization. The CPU workflow writes Figure 4 and its score and comparison tables. Panels E–F pool excitatory and inhibitory neurons. Panel G compares the five protocols within visual-reliability quintiles.
 
 ```bash
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 OPENBLAS_NUM_THREADS=1 .venv/bin/python figure4.py
 .venv/bin/python verify.py "$STIM_OUTPUT"
+.venv/bin/python reliability_map.py  # supplementary spatial reliability map (S2)
 ```
 
 ## Rerun the LSV1M simulations
@@ -41,8 +38,8 @@ export STIM_WORK="$REPO/../stimulation-runs"
 export STIM_EXPORT="$REPO/../new-responses"
 export STIM_BUDGET="$REPO/../stimulation-budget"
 
-python simulate.py retinotopic_intensity_0.025 --first-image  # one image, one trial
-python simulate.py retinotopic_intensity_0.025                # full grating condition
+python simulate.py retinotopic_intensity_0.05 --first-image  # one image, one trial
+python simulate.py retinotopic_intensity_0.05                # full grating condition
 ```
 
 For **panels A–D**, pass one condition name to `simulate.py`. Intensities below are the calibrated values used in the manuscript figure.
@@ -54,7 +51,7 @@ For **panels A–D**, pass one condition name to `simulate.py`. Intensities belo
 | Energy | 0.10 | `energy_intensity_0.10` | `energy_mnist` |
 | Shuffled-orientation BRCNN | 0.25 | `brcnn_random501_grating_i0.25` | `brcnn_random501_mnist_i0.25_8tr` |
 | BCNN | 0.30 | `cnn10_grating_i0.3` | `cnn10_mnist_i0.3_8tr` |
-| Retinotopic | 0.025 | `retinotopic_intensity_0.025` | `retinotopic_mnist_i0.025_8tr` |
+| Retinotopic | 0.05 | `retinotopic_intensity_0.05` | `retinotopic_mnist_i0.05_8tr` |
 
 Visual targets and optical gratings use 20 trials. For MNIST the figure uses optical trials 0–7, including the first eight of the 20 recorded BRCNN and Energy baseline trials.
 
@@ -68,4 +65,4 @@ while IFS= read -r condition; do python simulate.py "$condition" || exit 1; done
 STIM_RESPONSES="$STIM_EXPORT" OPENBLAS_NUM_THREADS=1 .venv/bin/python figure4.py
 ```
 
-The [condition registry](conditions.json) lists every input and response file. See the [reproduction details](docs/reproduction.md) for emitter-pattern generation, provenance and validation. A clean checkout reproduced the manuscript Figure 4 PNG byte-for-byte and all 124 rows of the four output tables exactly.
+The [condition registry](conditions.json) lists every input and response file. See the [reproduction details](docs/reproduction.md) for emitter-pattern generation, provenance and validation.

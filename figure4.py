@@ -20,9 +20,9 @@ protocols = [
     (0.25, extension / "brcnn_random501_grating_i0.25", slow / "brcnn_random501_mnist_i0.25_8tr"),
     (0.30, extension / "cnn10_grating_i0.3", BASE / "mnist_selected_20261126/cnn10_mnist_i0.3_8tr"),
     (
-        0.025,
-        BASE / "retinotopic_calibration/retinotopic_intensity_0.025",
-        slow / "retinotopic_mnist_i0.025_8tr",
+        0.05,
+        BASE / "retinotopic_calibration/retinotopic_intensity_0.05",
+        slow / "retinotopic_mnist_i0.05_8tr",
     ),
 ]
 
@@ -70,6 +70,8 @@ def main():
     data = figure.statistics(sources)
     curves = calculate(figure, sources, data)
     figure.render(sources, data, curves)
+    from pooled_figure import finish
+    finish()
 
 
 if __name__ == "__main__":

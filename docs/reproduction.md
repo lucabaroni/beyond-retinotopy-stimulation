@@ -52,20 +52,9 @@ done
 
 The learned predictors use original image normalization, electrode-to-neuron lookup and clipping. The orientation perturbations change the BRCNN readout angle or the Energy model orientation before the forward pass. Lateral displacement is applied in the simulator, so those jobs reuse the baseline patterns. For an independent numerical check, use `python compare_patterns.py "$STIM_DATA" "$GENERATED"` in the plotting environment. Floating-point kernels can vary by hardware.
 
-## Verification on the shared cluster
+## Manuscript and reference outputs
 
-A clean Git clone and a newly installed Python 3.12 plotting environment regenerated the complete figure from the separately extracted input bundle. The Figure 4 PNG matched byte-for-byte, the PDF matched after ignoring its creation timestamp, and all 124 rows of the four output tables matched the archived tables exactly. The input bundle passed all 476 SHA-256 checks.
-
-All 410 emitter arrays were regenerated on CPU. The largest absolute deviation in normalized drive was 0.00000396. The 34 retinotopic arrays and the 120 Energy orientation-offset arrays matched exactly. A new installation of the pinned simulator Python packages, using the existing MPI-enabled NEST and step-current binaries, constructed all 26 optical experiment schedules and verified all 6,160 presentations against their patterns, intensities and trial IDs.
-
-A fresh export from the archived retinotopic calibration spikes reproduced all 3,750,000 firing rates exactly (20 trials × 4 gratings × 46,875 neurons), along with the neuron IDs, trial IDs and stimulus names. Recomputing panel C from those rates gave −0.0531766343 for excitatory and −0.0512919767 for inhibitory neurons.
-
-Fresh natural-vision and retinotopic simulations each presented the 0° grating once, using one exclusive node and 16 MPI ranks. Both completed through spike export (13 min 56 s visual, 21 min 15 s optical). The new optical rates at 0.025 matched the corresponding first archived presentation for every excitatory and inhibitory neuron, with zero maximum error. Visual presentation order in the 20-trial reference was shuffled, so the single visual run has a different stimulus history. The complete figure and multi-trial score checks above use archived recordings. Production-scale simulations and a new native NEST build were outside this verification run.
-
-
-## Provenance
-
-The paper inputs are identified by content because the working manuscript included uncommitted changes. The SHA-256 of the manuscript source (`main.tex`) is `21fb1dec345179542a193ca78ae2e30598b868c791cd7959faff179b0cf63a63` and the compiled manuscript SHA-256 is `15b573bfb4da70d23b16df128e8474b470404ac0532c4fca70c4ae444f254f8d`. The full stimulation figure was the default `figure4_combined.pdf` in the `figure4_calibrated_mnist_8tr` output directory.
+The supplied manuscript PDF has SHA-256 `8008e023665ca81157b7a1a9fbae04854b0728c6bd18758b7f1ffd9bf89895a6`. Its Methods specify retinotopic intensity 0.05 for gratings and MNIST. The archived figure source is `figure4_reliability_drafts/figure4_retinotopic_0_05_mean_ci.png`. The reference tables come from `figure4_calibrated_mnist_8tr_ret_005` and `figure4_reliability_drafts/retinotopic_0.05_analysis`.
 
 | Result or stage | Source used in the paper archive | Reproduction entry point |
 |---|---|---|
@@ -74,6 +63,8 @@ The paper inputs are identified by content because the working manuscript includ
 | Orientation offsets and displacements | robustness_patterns and robustness_runtime, standard eight-trial MNIST manifest | `patterns/predict.py`, `LSV1M/shifts.py`, `offsets.json` |
 | Spike-to-rate extraction | analyze_calibration and verify_pilot window, trial and identity handling | `LSV1M/export.py` |
 | Figure 4A–B | figure4_calibrated_mnist, figure4_combined, render_figure4_ret_low_preview, original notebook response renderer | `figure4.py`, `maps.py` |
-| Figure 4C–F | figure4_combined and figure4_matched_robustness, final source and score tables | `figure4.py`, `figure4_combined.py`, `figure4_matched_robustness.py` |
+| Figure 4C–D and population-specific robustness tables | figure4_combined and figure4_matched_robustness, final source and score tables | `figure4.py`, `figure4_combined.py`, `figure4_matched_robustness.py` |
+| Figure 4E–G | figure4_pooled_reliability, compare_mnist_quintile_distributions and manuscript layout | `pooled_figure.py` |
+| Supplementary cortical reliability map | map_mnist_reliability_quintiles | `reliability_map.py` |
 
 `conditions.json` maps every condition to its input directory, trial count and response file. `reference/datastores.json` records the originating raw datastore and the hash of its actual modified parameters. Those paths are relative to the original archive. Raw spike datastores are needed only to repeat the spike extraction independently of simulation. The author-supplied HDF5 exports in the bundle suffice for all figure commands.
