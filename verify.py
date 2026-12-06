@@ -1,6 +1,7 @@
 """Compare regenerated Figure 4 tables and panels with the final manuscript."""
 import argparse
 import csv
+import math
 import subprocess
 import tempfile
 from PIL import Image, ImageChops
@@ -31,8 +32,21 @@ def main():
     args = parser.parse_args()
     for path in sorted(REFERENCE.glob("*.csv")):
         expected = rows(path)
-        if expected != rows(args.output / path.name):
-            raise ValueError(f"{path.name} differs from the reference")
+        actual = rows(args.output / path.name)
+        if len(expected) != len(actual) or expected[0] != actual[0]:
+            raise ValueError(f"{path.name} has different rows or columns")
+        for i, (left, right) in enumerate(zip(expected[1:], actual[1:]), 2):
+            if len(left) != len(right):
+                raise ValueError(f"{path.name}, row {i} has different columns")
+            for column, x, y in zip(expected[0], left, right):
+                if x == y:
+                    continue
+                # SciPy's Student-t tail probabilities may differ by a few ULPs.
+                if column in {"p_mean", "holm_p_mean"}:
+                    value = float(x)
+                    if abs(value - float(y)) <= 2 * math.ulp(value):
+                        continue
+                raise ValueError(f"{path.name}, row {i}, {column}: expected {x}, got {y}")
         print(f"{path.name}: {len(expected)-1} matching rows")
     compare_pixels(PAPER_PNG, args.output / "figure4_combined.png")
     if args.manuscript_pdf:
