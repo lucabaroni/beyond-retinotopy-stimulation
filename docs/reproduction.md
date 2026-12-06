@@ -56,6 +56,10 @@ The learned predictors use original image normalization, electrode-to-neuron loo
 
 The supplied manuscript PDF has SHA-256 `8008e023665ca81157b7a1a9fbae04854b0728c6bd18758b7f1ffd9bf89895a6`. Its Methods specify retinotopic intensity 0.05 for gratings and MNIST. The archived figure source is `figure4_reliability_drafts/figure4_retinotopic_0_05_mean_ci.png`. The reference tables come from `figure4_calibrated_mnist_8tr_ret_005` and `figure4_reliability_drafts/retinotopic_0.05_analysis`.
 
+A clean checkout regenerated Figure 4 byte-for-byte from the 476 checksum-verified bundle files (Python 3.12, Ghostscript 10.02.1 and Tectonic 0.17). All 217 rows of the six tables agreed with the archived values. Three Student-t probability cells differed by at most two floating-point units in the last place. The supplementary spatial map matched the archived viridis map pixel for pixel, and its three regional summaries matched exactly.
+
+A fresh LSV1M simulation presented the 0° grating once at 0.05. Simulation and spike export took 21 min 15 s on one exclusive node with 16 MPI ranks. All 37,500 excitatory and 9,375 inhibitory neuron IDs and firing rates matched the archived trial exactly. The full grating and MNIST comparisons above used saved multi-trial responses.
+
 | Result or stage | Source used in the paper archive | Reproduction entry point |
 |---|---|---|
 | Normal-vision targets and optical spiking model | LSV1M model, param_nat_img, static-image and optogenetic experiment factories | `LSV1M/`, `simulate.py` |
